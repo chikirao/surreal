@@ -1,0 +1,19 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local dependency/build folders, if tooling is added later
+node_modules/
+dist/
+build/
+.cache/
+
+# Local environment files
+.env
+.env.*
+
+# Original single-file backup, not needed for GitHub Pages
+surreal-engine.html

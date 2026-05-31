@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SURREAL ENGINE</title>
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="assets/icons/favicon.ico">
+<link rel="icon" href="assets/icons/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#c6ff3a">
+<meta name="msapplication-TileColor" content="#050604">
+<meta name="msapplication-config" content="browserconfig.xml">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<div class="bgimg"></div>
+<div class="noise"></div>
+
+<div class="app">
+  <!-- NAV -->
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="logo"><span class="mark" aria-hidden="true"></span><span>SURREAL</span></div>
+      <div class="nav-tabs" id="navtabs"></div>
+      <div class="nav-actions">
+        <div class="lang-switch" aria-label="Language">
+          <button type="button" data-lang="ru" class="on">RU</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <button class="contact" id="copytop">COPY ↗</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <!-- mobile tabs -->
+    <div class="mobnav" id="mobnav"></div>
+
+    <!-- HERO -->
+    <div class="hero">
+      <h1 id="heroTitle">Join the <em>uncanny</em></h1>
+      <div class="hero-sub">
+        <div class="hs"><b id="engineMeta">Engine v4.0</b><span id="engineText">Modular synthesis</span></div>
+        <div class="hs"><b id="paramsMeta">22 params</b><span id="paramsText">100+ options</span></div>
+        <div class="hs"><b id="outputMeta">Output</b><span id="outputText">MJ · Nano · GPT</span></div>
+        <div class="hs"><b id="liveToken">00 tokens</b><span id="liveText">Generated live</span></div>
+      </div>
+    </div>
+
+    <!-- TAB PANELS -->
+    <div id="panels"></div>
+  </div>
+
+  <!-- DOCK -->
+  <div class="dock">
+    <div class="dock-inner">
+      <div class="dock-top">
+        <span class="lbl"><span id="dockGenerated">GENERATED PROMPT</span> — <span id="ccount">0</span> <span id="dockChars">CHARS</span></span>
+        <div class="dock-actions">
+          <button class="btn" id="reset">RESET</button>
+          <button class="btn btn-pri" id="copy">COPY</button>
+        </div>
+      </div>
+      <div class="out" id="out"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-cols">
+        <div class="fcol">
+          <h5>Modules</h5>
+          <div class="fitem" data-go="0"><span class="fn">1.1</span> Camera</div>
+          <div class="fitem" data-go="1"><span class="fn">1.2</span> Face</div>
+          <div class="fitem" data-go="2"><span class="fn">1.3</span> Skin</div>
+          <div class="fitem" data-go="3"><span class="fn">1.4</span> Light</div>
+        </div>
+        <div class="fcol">
+          <h5>More</h5>
+          <div class="fitem" data-go="4"><span class="fn">2.1</span> World</div>
+          <div class="fitem" data-go="5"><span class="fn">2.2</span> Render</div>
+          <div class="fitem" data-go="6"><span class="fn">2.3</span> Custom</div>
+        </div>
+        <div class="fcol">
+          <h5>Output</h5>
+          <div class="fitem"><span class="fn">3.1</span> Midjourney</div>
+          <div class="fitem"><span class="fn">3.2</span> Nano Banana</div>
+          <div class="fitem"><span class="fn">3.3</span> GPT Image</div>
+        </div>
+        <div class="fcol">
+          <h5>System</h5>
+          <div class="fitem"><span class="fn">4.1</span> Post-human</div>
+          <div class="fitem"><span class="fn">4.2</span> Uncanny</div>
+          <div class="fitem"><span class="fn">4.3</span> Editorial</div>
+        </div>
+      </div>
+      <div class="foot-brand">
+        <div class="foot-logo">◆SE</div>
+        <div class="foot-copy">© 2026 SURREAL ENGINE<br>MODULAR PROMPT SYNTHESIS</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">COPIED TO CLIPBOARD</div>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
+
