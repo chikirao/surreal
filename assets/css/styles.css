@@ -133,6 +133,12 @@ html,body{background:var(--bg);color:var(--ink);font-family:'JetBrains Mono',mon
 .mobnav{display:none;gap:4px;overflow-x:auto;padding:10px 0 2px}
 .mobnav .nav-tab{flex-shrink:0}
 
+@media(min-width:900px){
+  .bgimg{background-color:var(--bg);background-position:right center;background-size:auto 100%;background-repeat:no-repeat}
+  .bgimg::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,var(--bg) 0%,var(--bg) 52%,rgba(12,13,10,.96) 62%,rgba(12,13,10,.68) 72%,rgba(12,13,10,0) 84%)}
+  .bgimg::after{z-index:2}
+}
+
 @media(min-width:1024px){
   .wrap{max-width:1320px;padding:0 30px}
   .nav,.dock{max-width:1320px;padding:0 30px}
